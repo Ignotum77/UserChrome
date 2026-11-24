@@ -10,13 +10,13 @@ For Thunder&Betterbird it removes a column picker in the mail box.
 1. `about:config`
 2. set `toolkit.legacyUserProfileCustomizations.stylesheets` to true  
    if you want my `userContent.css` for Firefox, add the following to `about:config`:  
-    `userChrome+Content.newtab.image.BibleStudy`  
-    `userChrome+Content.newtab.image.BibleStudy1`  
-    `userChrome+Content.newtab.image.BibleStudy2`  
-    `userChrome+Content.newtab.image.AlleenZijn`  
-    `userChrome+Content.newtab.image.Begrepen`  
-    `userChrome+Content.newtab.image.Bidden`  
-    `userChrome+Content.newtab.image.ZichzelfZijn`  
+   &nbsp;&nbsp;&nbsp; `userChrome+Content.newtab.image.BibleStudy`  
+   &nbsp;&nbsp;&nbsp; `userChrome+Content.newtab.image.BibleStudy1`  
+   &nbsp;&nbsp;&nbsp; `userChrome+Content.newtab.image.BibleStudy2`  
+   &nbsp;&nbsp;&nbsp; `userChrome+Content.newtab.image.AlleenZijn`  
+   &nbsp;&nbsp;&nbsp; `userChrome+Content.newtab.image.Begrepen`  
+   &nbsp;&nbsp;&nbsp; `userChrome+Content.newtab.image.Bidden`  
+   &nbsp;&nbsp;&nbsp; `userChrome+Content.newtab.image.ZichzelfZijn`  
    and set one of them on true  
    (last four images are Dutch quotes)
 4. download the css files

@@ -7,8 +7,6 @@
     display: none !important;
   }
   @media -moz-pref("userChrome+Content.newtab.image.BibleStudy"),
-         -moz-pref("userChrome+Content.newtab.image.BibleStudy1"),
-         -moz-pref("userChrome+Content.newtab.image.BibleStudy2"),
          -moz-pref("userChrome+Content.newtab.image.AlleenZijn"),
          -moz-pref("userChrome+Content.newtab.image.Begrepen"),
          -moz-pref("userChrome+Content.newtab.image.Bidden"),
@@ -19,14 +17,6 @@
       background-position: center !important;
       @media -moz-pref("userChrome+Content.newtab.image.BibleStudy") {
         background-image: url("./images/BibleStudy.png") !important;
-        background-color: lightgreen !important;
-      }
-      @media -moz-pref("userChrome+Content.newtab.image.BibleStudy1") {
-        background-image: url("./images/BibleStudy1.png") !important;
-        background-color: lightgreen !important;
-      }
-      @media -moz-pref("userChrome+Content.newtab.image.BibleStudy2") {
-        background-image: url("./images/BibleStudy2.png") !important;
         background-color: lightgreen !important;
       }
       @media -moz-pref("userChrome+Content.newtab.image.AlleenZijn") {

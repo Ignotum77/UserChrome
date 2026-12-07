@@ -24,7 +24,7 @@
         background-color: #529cbf !important;
       }
       @media -moz-pref("userChrome+Content.newtab.image.Begrepen") {
-        background-image: url("./images/begrepen.jpg") !important;
+        background-image: url("./images/begrepen.png") !important;
         background-color: black !important;
       }
       @media -moz-pref("userChrome+Content.newtab.image.Bidden") {
